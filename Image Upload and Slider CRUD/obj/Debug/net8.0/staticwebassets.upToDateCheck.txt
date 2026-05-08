@@ -1,0 +1,9 @@
+wwwroot\assets\demo\chart-area-demo.js
+wwwroot\assets\demo\chart-bar-demo.js
+wwwroot\assets\demo\chart-pie-demo.js
+wwwroot\assets\demo\datatables-demo.js
+wwwroot\assets\img\error-404-monochrome.svg
+wwwroot\css\styles.css
+wwwroot\js\datatables-simple-demo.js
+wwwroot\js\scripts.js
+wwwroot\uploads\sliders\56ba7e06-58a6-48b6-bf5e-118e64b0140b44153_QOxMvAjF_e0h_VQU2QVB3A.jpg
